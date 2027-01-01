@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3eb">
+  <meta name="description" content="Демонстрационное меню MIEL Café.">
+  <title>Меню | MIEL Café</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header" id="top">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="MIEL, на главную">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M5 32V8l15 17L35 8v24M13 8l7 8 7-8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span>MIEL<small>CAFÉ</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню"><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+        <a href="menu.html" aria-current="page">Меню</a>
+        <a href="about.html">О кафе</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="coffee.html">Кофе</a>
+        <a href="faq.html">Вопросы</a>
+        <a href="booking.html" class="nav-mobile-book">Бронирование</a>
+      </nav>
+      <a class="button button-small header-book" href="booking.html">Забронировать столик</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-intro wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Меню</span></nav>
+      <p class="eyebrow">МЕНЮ / MIEL</p>
+      <h1>Пауза со вкусом<span class="gold">.</span></h1><p>Кофе, завтраки, десерты и напитки для неспешных встреч.</p>
+    </section>    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">НА ЛЮБОЙ МОМЕНТ ДНЯ</p><h2 id="menu-title">Меню MIEL<span class="gold">.</span></h2></div>
+          <p>Выберите категорию или найдите блюдо по названию. Все позиции и цены демонстрационные.</p>
+        </div>
+        <div class="menu-controls" aria-label="Фильтры меню">
+          <div class="filters" role="group" aria-label="Категория блюд">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Всё меню</button>
+            <button class="filter" type="button" data-filter="coffee" aria-pressed="false">Кофе</button>
+            <button class="filter" type="button" data-filter="breakfast" aria-pressed="false">Завтраки</button>
+            <button class="filter" type="button" data-filter="dessert" aria-pressed="false">Десерты</button>
+            <button class="filter" type="button" data-filter="tea" aria-pressed="false">Чай и напитки</button>
+          </div>
+          <span id="menu-count" class="menu-count" aria-live="polite">18 позиций</span>
+        </div>
+        <div class="menu-search"><label for="dish-search">Поиск по меню</label><input id="dish-search" type="search" placeholder="Например, капучино"><button class="button button-small" type="button" id="clear-search">Очистить</button></div>
+        <div class="menu-list" id="menu-list">
+          <article class="menu-item" data-category="coffee"><span class="menu-tag">КОФЕ / 180 МЛ</span><div class="dish-heading"><h3>Капучино</h3><span class="price">1 690 ₸</span></div><p>Эспрессо, нежное молоко и бархатистая пена.</p></article>
+          <article class="menu-item" data-category="coffee"><span class="menu-tag">КОФЕ / 250 МЛ</span><div class="dish-heading"><h3>Раф с ванилью</h3><span class="price">2 190 ₸</span></div><p>Сливочная текстура, эспрессо и аромат ванили.</p></article>
+          <article class="menu-item" data-category="coffee"><span class="menu-tag">КОФЕ / 200 МЛ</span><div class="dish-heading"><h3>Флэт уайт</h3><span class="price">1 890 ₸</span></div><p>Двойной эспрессо и тонкий слой микропены.</p></article>
+          <article class="menu-item" data-category="breakfast"><span class="menu-tag">ЗАВТРАКИ / 220 Г</span><div class="dish-heading"><h3>Тост с авокадо</h3><span class="price">3 890 ₸</span></div><p>Хрустящий хлеб, авокадо, яйцо пашот, зелень.</p></article>
+          <article class="menu-item" data-category="breakfast"><span class="menu-tag">ЗАВТРАКИ / 200 Г</span><div class="dish-heading"><h3>Сырники с ягодами</h3><span class="price">3 290 ₸</span></div><p>Нежные сырники, сметана, ягодный соус.</p></article>
+          <article class="menu-item" data-category="breakfast"><span class="menu-tag">ЗАВТРАКИ / 120 Г</span><div class="dish-heading"><h3>Миндальный круассан</h3><span class="price">2 190 ₸</span></div><p>Слоёное тесто, миндальный крем и лепестки.</p></article>
+          <article class="menu-item" data-category="dessert"><span class="menu-tag">ДЕСЕРТЫ / 140 Г</span><div class="dish-heading"><h3>Тирамису</h3><span class="price">2 790 ₸</span></div><p>Маскарпоне, кофе, савоярди и какао.</p></article>
+          <article class="menu-item" data-category="dessert"><span class="menu-tag">ДЕСЕРТЫ / 130 Г</span><div class="dish-heading"><h3>Шоколадный тарт</h3><span class="price">2 990 ₸</span></div><p>Песочная основа, шоколадный ганаш, щепотка соли.</p></article>
+
+          <article class="menu-item" data-category="coffee"><span class="menu-tag">КОФЕ / 40 МЛ</span><div class="dish-heading"><h3>Эспрессо</h3><span class="price">1 190 ₸</span></div><p>Концентрированный напиток с насыщенным ароматом.</p></article>
+          <article class="menu-item" data-category="coffee"><span class="menu-tag">КОФЕ / 300 МЛ</span><div class="dish-heading"><h3>Айс-латте</h3><span class="price">2 290 ₸</span></div><p>Эспрессо, молоко и лёд.</p></article>
+          <article class="menu-item" data-category="coffee"><span class="menu-tag">КОФЕ / 250 МЛ</span><div class="dish-heading"><h3>Мокка</h3><span class="price">2 490 ₸</span></div><p>Эспрессо, молоко и тёмный шоколад.</p></article>
+          <article class="menu-item" data-category="breakfast"><span class="menu-tag">ЗАВТРАКИ / 260 Г</span><div class="dish-heading"><h3>Омлет с зеленью</h3><span class="price">3 390 ₸</span></div><p>Воздушный омлет, томаты и свежая зелень.</p></article>
+          <article class="menu-item" data-category="breakfast"><span class="menu-tag">ЗАВТРАКИ / 240 Г</span><div class="dish-heading"><h3>Гранола с йогуртом</h3><span class="price">2 890 ₸</span></div><p>Хрустящая гранола, натуральный йогурт, сезонные ягоды.</p></article>
+          <article class="menu-item" data-category="dessert"><span class="menu-tag">ДЕСЕРТЫ / 140 Г</span><div class="dish-heading"><h3>Ванильный чизкейк</h3><span class="price">2 990 ₸</span></div><p>Сливочный сыр, ваниль и песочная основа.</p></article>
+          <article class="menu-item" data-category="dessert"><span class="menu-tag">ДЕСЕРТЫ / 110 Г</span><div class="dish-heading"><h3>Лимонный крем</h3><span class="price">2 590 ₸</span></div><p>Нежный цитрусовый крем и лёгкая меренга.</p></article>
+          <article class="menu-item" data-category="tea"><span class="menu-tag">ЧАЙ / 400 МЛ</span><div class="dish-heading"><h3>Жасминовый зелёный чай</h3><span class="price">1 990 ₸</span></div><p>Мягкий цветочный аромат.</p></article>
+          <article class="menu-item" data-category="tea"><span class="menu-tag">ЧАЙ / 400 МЛ</span><div class="dish-heading"><h3>Эрл грей</h3><span class="price">1 990 ₸</span></div><p>Чёрный чай с ароматом бергамота.</p></article>
+          <article class="menu-item" data-category="tea"><span class="menu-tag">НАПИТОК / 300 МЛ</span><div class="dish-heading"><h3>Ягодный лимонад</h3><span class="price">2 390 ₸</span></div><p>Ягодное пюре, лимон и газированная вода.</p></article>
+        </div>
+        <p class="empty-result" id="empty-result" hidden>Ничего не найдено. Попробуйте другой запрос или выберите «Всё меню».</p>
+        <p class="menu-disclaimer">Иллюстративное меню: наличие, состав, аллергены и цены необходимо уточнить перед запуском реального кафе.</p>
+      </div>
+    </section>    <section class="page-cta wrap reveal"><div><p class="eyebrow">MIEL CAFÉ</p><h2>Любите кофе?</h2><p>Узнайте, чем отличаются наши демонстрационные позиции кофейной карты.</p></div><a class="button" href="coffee.html">Кофейный гид</a></section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-main">
+      <div><a class="brand footer-brand" href="index.html" aria-label="MIEL, наверх"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M5 32V8l15 17L35 8v24M13 8l7 8 7-8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>MIEL<small>CAFÉ</small></span></a><p>Маленькие моменты. Большое тепло.</p></div>
+      <nav aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="menu.html" aria-current="page">Меню</a>
+        <a href="about.html">О кафе</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="coffee.html">Кофе</a>
+        <a href="faq.html">Вопросы</a>
+        <a href="booking.html">Бронирование</a>
+      </nav>
+      <a class="back-top text-link" href="#top">К началу страницы</a>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span id="year">2027</span> MIEL · Демонстрационная концепция</span><span>Не является действующим кафе. Изображения иллюстративные.</span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

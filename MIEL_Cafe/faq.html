@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3eb">
+  <meta name="description" content="Частые вопросы о демонстрационном сайте MIEL.">
+  <title>Вопросы и ответы | MIEL Café</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header" id="top">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="MIEL, на главную">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M5 32V8l15 17L35 8v24M13 8l7 8 7-8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span>MIEL<small>CAFÉ</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню"><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О кафе</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="coffee.html">Кофе</a>
+        <a href="faq.html" aria-current="page">Вопросы</a>
+        <a href="booking.html" class="nav-mobile-book">Бронирование</a>
+      </nav>
+      <a class="button button-small header-book" href="booking.html">Забронировать столик</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-intro wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Частые вопросы</span></nav>
+      <p class="eyebrow">ЧАСТЫЕ ВОПРОСЫ / MIEL</p>
+      <h1>Что важно знать<span class="gold">.</span></h1><p>Ответы о меню, демо-бронировании и самом проекте.</p>
+    </section>
+    <section class="wrap faq-layout"><div class="faq-list"><details class="faq-item"><summary>MIEL — реально работающий ресторан?</summary><p>Нет. Это вымышленная дизайн-концепция для демонстрации frontend-разработки, без реального заведения.</p></details>
+<details class="faq-item"><summary>Можно ли забронировать столик на самом деле?</summary><p>Нет. Форма сохраняет демонстрационный черновик. Она не отправляет данные, не проверяет наличие столиков и не создаёт подтверждённую бронь.</p></details>
+<details class="faq-item"><summary>Где находятся контакты и адрес кафе?</summary><p>Реальных контактов и адреса нет: они будут добавлены только после предоставления подтверждённых сведений владельцем заведения.</p></details>
+<details class="faq-item"><summary>Где хранится демонстрационная бронь?</summary><p>В localStorage текущего браузера. При блокировке хранилища черновик остается только в памяти страницы. Удалить черновик можно в форме бронирования.</p></details>
+<details class="faq-item"><summary>Можно ли посмотреть меню без интернета?</summary><p>Да. Все страницы, код и изображения хранятся локально. Откройте index.html в современном браузере.</p></details>
+<details class="faq-item"><summary>Указанные цены и состав настоящие?</summary><p>Нет. Это примеры меню и цен в тенге. Актуальный ассортимент, аллергены, состав и стоимость должны быть подтверждены перед реальным запуском.</p></details>
+<details class="faq-item"><summary>Есть ли платные сервисы или аналитика?</summary><p>Нет. Сайт использует чистые HTML, CSS и JavaScript, системные шрифты и локальные изображения. Внешние запросы, платежи и аналитика не подключены.</p></details>
+</div><aside class="faq-aside"><img src="assets/breakfast.jpg" alt="Кофе и круассан" width="960" height="640" loading="lazy"><p class="eyebrow">MIEL CAFÉ</p><h3>Всё начинается с кофе.</h3><p>Познакомьтесь с меню и выберите любимое сочетание.</p><a href="menu.html" class="text-link">Открыть меню</a></aside></section>
+    <section class="page-cta wrap reveal"><div><p class="eyebrow">MIEL CAFÉ</p><h2>Попробуйте форму.</h2><p>Проверьте, как работает демонстрационное бронирование.</p></div><a class="button" href="booking.html">Создать черновик</a></section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-main">
+      <div><a class="brand footer-brand" href="index.html" aria-label="MIEL, наверх"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M5 32V8l15 17L35 8v24M13 8l7 8 7-8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>MIEL<small>CAFÉ</small></span></a><p>Маленькие моменты. Большое тепло.</p></div>
+      <nav aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О кафе</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="coffee.html">Кофе</a>
+        <a href="faq.html" aria-current="page">Вопросы</a>
+        <a href="booking.html">Бронирование</a>
+      </nav>
+      <a class="back-top text-link" href="#top">К началу страницы</a>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span id="year">2027</span> MIEL · Демонстрационная концепция</span><span>Не является действующим кафе. Изображения иллюстративные.</span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
